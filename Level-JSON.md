@@ -50,7 +50,7 @@ Full example:
 	   "Bpm": 120.0
 	},
 	"InitTimeSignature": {
-           "Tick": 0,
+       "Tick": 0,
 	   "Numerator": 4,
 	   "Denominator": 4
 	},
@@ -89,13 +89,13 @@ Full example:
 			"Tick": 2700,
 			"Lane": 4,
 			"Type": 0,
-                        "Duration": 300
+            "Duration": 300
 		},
                 {
 			"Tick": 5523,
 			"Lane": 2,
 			"Type": 0,
-                        "Duration": 600
+            "Duration": 600
 		}
 	],
 	"ShiftNotes": [],
@@ -104,7 +104,7 @@ Full example:
 			"Tick": 8888,
 			"Lane": 3,
 			"Type": 0,
-                        "Duration": 1200
+            "Duration": 1200
 		}
 	]
 }
