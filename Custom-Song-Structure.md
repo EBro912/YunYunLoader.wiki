@@ -3,7 +3,7 @@ Songs are currently structured into various JSON configuration files, grouped un
 
 **Required Files**
 
-`song.json` - Holds all the necessary song data that the mod uses to load custom metadata and maps. **MUST** be named `song.json` or the mod will be unable to load your song.
+`song.json` - Holds all the necessary song data that the mod uses to load custom metadata and maps. This file **MUST** be named `song.json` or the mod will be unable to load your song.
 
 `music.ogg` - The music that your song uses. Can be named anything, but **must** be in the `.ogg` format.
 
