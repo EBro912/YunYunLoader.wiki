@@ -25,13 +25,13 @@ Level JSON is a bit more unique, and is the meat and bones of any custom song. A
    - **Tick** - The tick that the note will appear.
    - **Lane** - The lane the note appears in. Can be `2` (Left), `3` (Middle Left), `4` (Middle Right), or `5` (Right)
    - **Type** - Currently unused by the game, but still required. Can always be `0`.
-- **HoldNotes* - An array of hold notes. If your song has no single notes, leave this as an empty array `[]`.
+- **HoldNotes** - An array of hold notes. If your song has no hold notes, leave this as an empty array `[]`.
    - **Tick** - The tick that the note will appear.
    - **Lane** - The lane the note appears in. Can be `2` (Left), `3` (Middle Left), `4` (Middle Right), or `5` (Right)
    - **Type** - Currently unused by the game, but still required. Can always be `0`.
    - **Duration** - The duration (in ticks) that this note must be held for.
 - **ShiftNotes** - Currently unused but required. Can be left as an empty array `[]`. Takes the same parameters as a `SingleNote` if you want to try it out.
-- **RushNotes** - An array of rush notes.
+- **RushNotes** - An array of rush notes. If your song has no rush notes, leave this as an empty array `[]`.
    - **Tick** - The tick that the note will appear.
    - **Lane** - The lane the note appears in. Can be `2` (Left), `3` (Middle Left), `4` (Middle Right), or `5` (Right)
    - **Type** - Currently unused by the game, but still required. Can always be `0`.
