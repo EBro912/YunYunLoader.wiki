@@ -10,7 +10,6 @@ YunYunLoader currently offers the following functionality:
 - Utilizes the existing save system to save your scores for custom songs
 - Prevents any story progression, achievements, or leaderboard scoring while playing custom songs
 
-What YunYunLoader currently lacks:
-- A way to easily make custom songs. While a visual editor is planned, currently maps must be built by hand note-by-note in a text editor.
+A web-based editor for creating custom levels is available [here](https://ebro912.github.io/YunYunEditor/). The code for the editor is completely open source at the [YunYunEditor](https://github.com/EBro912/YunYunEditor) repository.
 
-You can read more about how custom songs are currently created by clicking on the wiki pages on the sidebar.
+You can read more about how custom songs are formatted by clicking on the wiki pages on the sidebar.
