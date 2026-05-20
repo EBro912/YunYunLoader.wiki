@@ -16,9 +16,9 @@ Full example:
 {
 	"ID": "ExampleSong",
 	"Audio": "example.ogg",
-        "Icon": "my_icon.png",
+    "Icon": "my_icon.png",
 	"Title": "Example Title",
-        "ListArtist": "Example List Artist"
+    "ListArtist": "Example List Artist",
 	"Artist": "Example Artist",
 	"Lyricist": "Example Lyricist",
 	"Composer": "Unknown",
