@@ -2,7 +2,7 @@ Level JSON is a bit more unique, and is the meat and bones of any custom song. A
 
 - **Version** - Internal versioning used by the game. Leave this set to `1`.
 - **MusicInfoName** - The `ID` that is set in your `song.json`.
-- **Level** - The difficulty category that this map is. Must be a number from `1` to `5`.
+- **Level** - The difficulty category that this map is. Must be `1`, `3`, `4`, or `5`. (Level `2` is currently unused by the game)
 - **MusicPath** - The **name** of the song that this map uses. Unused by the game, but used by the modloader to allow per-map music, if desired.
 - **ScoreOffset** - The offset (in seconds) before the game begins ticking. Can be used for songs with long intros, or even be made negative if you want the map to begin before the song starts.
 - **InitBpm** - The initial BPM that the song starts at.
