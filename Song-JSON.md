@@ -4,7 +4,7 @@ An example `song.json` with explaination can be found below. **All fields are re
 - **Audio** - The path to the .ogg file your song uses, relative to your song's root folder.
 - **Icon** - The path to the .png/.jpg icon file your song uses, if any, relative to your song's root folder.
 - **Title, ListArtist, Artist, Lyricist, etc.** - Song metadata that will appear when your song is clicked on in-game.
-- **Levels** -  A JSON array containing each difficulty of your song. Internally, Yunyun defines these as Levels 1, 3, and 5, so the below example uses that notation in its file names.
+- **Levels** -  A JSON array containing each difficulty of your song. Internally, Yunyun defines these as Levels 1, 3, 4, and 5, (Level 2 is unused) so the below example uses that notation in its file names.
    - **Editor** - The person who edited the map. Usually your own name or whoever worked on it.
    - **Difficulty** - A number displaying the level's difficulty on the in-game lightning bolt meter.
    - **Path** - The path to the that level's map data, relative to your song's root folder.
