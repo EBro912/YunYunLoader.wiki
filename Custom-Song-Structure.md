@@ -1,5 +1,5 @@
 ## Song Structure
-Songs are currently structured into various JSON configuration files, grouped under a parent folder. The following files are usually found in a custom song folder:
+Songs are currently structured into various JSON configuration files, grouped under a parent folder or `.zip` file. The following files are usually found in a custom song folder/zip file:
 
 **Required Files**
 
